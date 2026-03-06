@@ -64,7 +64,7 @@ export default function Navbar() {
               e.preventDefault();
               handleClick("#home");
             }}
-            className="flex items-center gap-3 group"
+            className="flex items-center group"
           >
             <Image
               src="/images/page2_img1_1000x1000.png"
@@ -73,10 +73,6 @@ export default function Navbar() {
               height={40}
               className="rounded-md group-hover:scale-110 transition-transform duration-300"
             />
-            <span className="font-display text-lg md:text-xl font-bold tracking-wide">
-              <span className="text-rtp-red">RTP</span>
-              <span className="text-white hidden sm:inline"> Inc</span>
-            </span>
           </a>
 
           {/* Desktop Nav */}
