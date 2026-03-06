@@ -40,9 +40,8 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
             >
-              <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4">
+              <h1 className="font-display text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4 whitespace-nowrap">
                 <span className="text-gradient-red">RealTalk</span>
-                <br />
                 <span className="text-white">Productions</span>
                 <span className="text-gradient-gold">_Inc</span>
               </h1>
